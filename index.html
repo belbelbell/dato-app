@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Dato app, cuaderno de curiosidades</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="pad">
+        <div class="logo">dato<i></i><small>app</small></div>
+        <button class="ghost" data-act="reset">Reiniciar demo</button>
+      </header>
+      <main class="pad" id="main"></main>
+    </div>
+    <nav aria-label="Principal">
+      <button data-act="tab" data-v="explore" id="navE">
+        <svg viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="9" />
+          <path d="M15.5 8.5l-2 5-5 2 2-5z" /></svg
+        >Explorar
+      </button>
+      <button class="add" data-act="compose"><span aria-hidden="true">＋</span>Anotar</button>
+      <button data-act="tab" data-v="me" id="navM">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 3a9 9 0 1 0 9 9h-9z" />
+          <path d="M15.5 3.7A9 9 0 0 1 20.3 8.5h-4.8z" /></svg
+        >Mi mapa
+      </button>
+    </nav>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <div id="modal"></div>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
